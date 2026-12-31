@@ -3,9 +3,11 @@
 
 # Muhtashim Malik
 
-### Senior Full-Stack Engineer | AI Products & Systems
+### Senior Full-Stack Engineer
 
-Building intelligent systems, scalable applications, and production-grade AI products.
+**AI Engineering · Backend Architecture · Full-Stack Development**
+
+Building intelligent applications and scalable, production-grade systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhtashim-malik)
 [![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhtashimatwork2@gmail.com)
@@ -16,21 +18,19 @@ Building intelligent systems, scalable applications, and production-grade AI pro
 
 ## 👨‍💻 About Me
 
-I'm a Senior Full-Stack Engineer with 6+ years of experience building scalable software, AI-powered products, and complex backend systems.
+I'm a Senior Full-Stack Engineer with 6+ years of experience building scalable applications, AI-powered products, and complex backend systems.
 
-I enjoy taking ownership of products from initial architecture and system design to implementation, deployment, and production optimization.
+I specialize in taking products from initial architecture and system design to implementation, deployment, and continuous optimization.
 
-My engineering interests include:
+My approach to engineering focuses on solving real-world problems through reliable, maintainable, and thoughtfully designed software.
 
-- 🤖 AI agents and LLM orchestration
-- 🧠 Retrieval-Augmented Generation (RAG)
+- 🤖 AI agents, LLM orchestration, and intelligent automation
+- 🧠 Retrieval-Augmented Generation (RAG) and hybrid search
+- 🏗️ Scalable, modular, and multi-tenant architectures
 - ⚡ High-performance backend systems
-- 🏗️ Scalable and multi-tenant architectures
-- 🔌 Model Context Protocol (MCP)
-- 🌐 Full-stack product engineering
-- 🔄 Asynchronous and event-driven systems
-
-I believe good engineering is about solving real problems with reliable, maintainable, and thoughtfully designed systems.
+- 🔌 Model Context Protocol (MCP) and AI integrations
+- 🌐 End-to-end full-stack product development
+- 🔄 Asynchronous processing and event-driven systems
 
 ---
 
@@ -38,36 +38,29 @@ I believe good engineering is about solving real problems with reliable, maintai
 
 ### Product-RAG — AI Commerce Assistant
 
-An AI-powered conversational commerce platform designed to help businesses deliver intelligent product discovery, personalized sales assistance, and customer engagement through WhatsApp.
+An AI-powered conversational commerce platform designed to deliver intelligent product discovery, personalized shopping assistance, and context-aware customer engagement.
 
-#### Key Features
+**Key Features**
 
-- Hybrid product retrieval combining semantic search and BM25.
+- Hybrid product retrieval using semantic search and BM25.
 - Context-aware product recommendations.
 - LLM-powered intent extraction and structured responses.
-- Cross-channel conversational architecture.
-- Multi-tenant data isolation.
+- WhatsApp-based conversational commerce.
+- Multi-tenant architecture with isolated data.
 - Asynchronous message processing with retries.
 - Product and SKU-level vector retrieval.
 - Credit-based usage and subscription management.
 
-#### Engineering Challenges
+**Engineering Challenges**
 
-- Optimizing hybrid retrieval accuracy.
-- Implementing reranking with fallback mechanisms.
-- Resolving asynchronous concurrency issues.
-- Isolating tenant and request-level state.
-- Designing reliable message queues and dead-letter handling.
+- Improving retrieval accuracy through hybrid search and reranking.
+- Handling asynchronous concurrency and request isolation.
+- Designing reliable message queues and failure recovery.
+- Maintaining consistent tenant-level data isolation.
 
-#### Tech Stack
+**Tech Stack**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+`Python` `FastAPI` `PostgreSQL` `Redis` `Qdrant` `Azure OpenAI` `Gemini`
 
 ---
 
@@ -94,6 +87,7 @@ An AI-powered conversational commerce platform designed to help businesses deliv
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
 ### AI & LLM Engineering
 
@@ -103,7 +97,6 @@ An AI-powered conversational commerce platform designed to help businesses deliv
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
-![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
 
 ### Databases & Vector Search
 
@@ -127,14 +120,14 @@ An AI-powered conversational commerce platform designed to help businesses deliv
 
 | Domain | Expertise |
 |---|---|
-| AI Engineering | LLM orchestration, AI agents, RAG |
+| AI Engineering | AI agents, LLM orchestration, RAG |
 | System Design | Scalable and multi-tenant architecture |
-| Backend | REST APIs, asynchronous processing, queues |
+| Backend | REST APIs, queues, caching, microservices |
 | Frontend | React, Next.js, TypeScript |
-| Retrieval | Hybrid search, embeddings, reranking |
+| Information Retrieval | Hybrid search, embeddings, reranking |
 | Security | Authentication, authorization, RBAC |
 | Infrastructure | Docker, CI/CD, cloud deployment |
-| Performance | Query optimization, caching, concurrency |
+| Performance | Query optimization, concurrency |
 | AI Integrations | MCP, tool calling, structured outputs |
 
 ---
@@ -157,22 +150,9 @@ An AI-powered conversational commerce platform designed to help businesses deliv
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muhthishimiscoding&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muhthishimiscoding&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
-
----
-
 ## 🤝 Let's Connect
 
-I'm interested in collaborating on challenging engineering problems, AI products, and ambitious technology teams.
+I'm interested in solving challenging engineering problems, building innovative AI products, and collaborating with ambitious technology teams.
 
 - **LinkedIn:** [Connect with me](https://linkedin.com/in/muhtashim-malik)
 - **Email:** [Get in touch](mailto:muhtashimatwork2@gmail.com)

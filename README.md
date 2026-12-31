@@ -5,7 +5,7 @@
 
 ### Senior Full-Stack Engineer | AI Products & Systems
 
-Building intelligent products, scalable backends, and AI-powered experiences.
+Building intelligent systems, scalable applications, and production-grade AI products.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhtashim-malik)
 [![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhtashimatwork2@gmail.com)
@@ -16,87 +16,62 @@ Building intelligent products, scalable backends, and AI-powered experiences.
 
 ## 👨‍💻 About Me
 
-I'm a Senior Full-Stack Engineer with 6+ years of experience building production-grade software, from complex backend systems to AI-powered applications.
+I'm a Senior Full-Stack Engineer with 6+ years of experience building scalable software, AI-powered products, and complex backend systems.
 
-I specialize in taking products from architecture and technical planning to development, deployment, and continuous improvement.
+I enjoy taking ownership of products from initial architecture and system design to implementation, deployment, and production optimization.
 
-My current focus is on:
+My engineering interests include:
 
-- 🤖 AI agents and intelligent automation
-- 🧠 RAG, hybrid retrieval, and LLM orchestration
+- 🤖 AI agents and LLM orchestration
+- 🧠 Retrieval-Augmented Generation (RAG)
 - ⚡ High-performance backend systems
-- 🏗️ Scalable and multi-tenant architecture
-- 🔌 Model Context Protocol (MCP) and AI integrations
-- 🌐 Modern full-stack web applications
+- 🏗️ Scalable and multi-tenant architectures
+- 🔌 Model Context Protocol (MCP)
+- 🌐 Full-stack product engineering
+- 🔄 Asynchronous and event-driven systems
 
-I enjoy solving problems that require more than just writing code — understanding the system, identifying bottlenecks, and engineering reliable solutions.
-
----
-
-## 🚀 Featured Engineering Projects
-
-### Chatflow — AI Customer Support & Sales Platform
-
-An AI-powered platform that helps businesses automate customer support, capture leads, and deliver context-aware responses.
-
-**Key contributions:**
-- Built the platform from the ground up.
-- Owned core architecture and end-to-end development.
-- Designed agent workflows using LangGraph.
-- Developed RAG pipelines with automated website crawling and document ingestion.
-- Implemented live web retrieval, knowledge-gap analysis, and human handoff.
-- Collaborated with developers on third-party integrations.
-
-**Impact:** 100+ active teams using the platform.
-
-`Next.js` `React` `TypeScript` `PostgreSQL` `LangGraph` `LangChain` `Pinecone`
+I believe good engineering is about solving real problems with reliable, maintainable, and thoughtfully designed systems.
 
 ---
+
+## 🚀 Featured Independent Project
 
 ### Product-RAG — AI Commerce Assistant
 
-An independent AI-powered conversational commerce platform for product discovery, sales assistance, and customer engagement.
+An AI-powered conversational commerce platform designed to help businesses deliver intelligent product discovery, personalized sales assistance, and customer engagement through WhatsApp.
 
-**Key engineering challenges:**
-- Hybrid semantic and keyword-based product retrieval.
+#### Key Features
+
+- Hybrid product retrieval combining semantic search and BM25.
+- Context-aware product recommendations.
 - LLM-powered intent extraction and structured responses.
-- Multi-tenant architecture with isolated data.
-- Asynchronous message processing with retries and dead-letter queues.
-- Resolving concurrency issues through isolated request state.
+- Cross-channel conversational architecture.
+- Multi-tenant data isolation.
+- Asynchronous message processing with retries.
+- Product and SKU-level vector retrieval.
+- Credit-based usage and subscription management.
 
-**Tech stack:**
+#### Engineering Challenges
 
-`Python` `FastAPI` `Qdrant` `Redis` `PostgreSQL` `Azure OpenAI` `Gemini`
+- Optimizing hybrid retrieval accuracy.
+- Implementing reranking with fallback mechanisms.
+- Resolving asynchronous concurrency issues.
+- Isolating tenant and request-level state.
+- Designing reliable message queues and dead-letter handling.
 
----
+#### Tech Stack
 
-### MCP Servers & AI Tooling
-
-Developed and deployed Model Context Protocol servers that connect AI assistants with external applications and structured tools.
-
-- Custom MCP servers using Python and FastAPI.
-- Application integrations and tool orchestration.
-- AI-accessible business workflows.
-- Secure API communication.
-
-`Python` `FastAPI` `MCP` `REST APIs`
-
----
-
-### Cadence — Chrome Screen Recorder
-
-Built a browser-based screen recording application focused on delivering a smooth and accessible recording experience.
-
-- 350+ users.
-- 4.9 rating.
-- Browser extension architecture.
-- AI-powered backend integrations.
-
-`JavaScript` `Chrome Extensions` `Python` `FastAPI`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Stack
 
 ### Languages
 
@@ -120,22 +95,23 @@ Built a browser-based screen recording application focused on delivering a smoot
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
 
-### AI & Machine Learning
+### AI & LLM Engineering
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-16A34A?style=flat-square)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-16A34A?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
+![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
 
 ### Databases & Vector Search
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
 
 ### Cloud & DevOps
 
@@ -151,14 +127,15 @@ Built a browser-based screen recording application focused on delivering a smoot
 
 | Domain | Expertise |
 |---|---|
-| AI Engineering | RAG, LLM orchestration, AI agents, MCP |
-| System Design | Multi-tenancy, modular architecture, scalability |
-| Backend | REST APIs, async processing, queues, caching |
+| AI Engineering | LLM orchestration, AI agents, RAG |
+| System Design | Scalable and multi-tenant architecture |
+| Backend | REST APIs, asynchronous processing, queues |
 | Frontend | React, Next.js, TypeScript |
-| Security | Authentication, authorization, RBAC |
 | Retrieval | Hybrid search, embeddings, reranking |
-| DevOps | Docker, CI/CD, cloud deployment |
-| Quality | Testing, debugging, performance optimization |
+| Security | Authentication, authorization, RBAC |
+| Infrastructure | Docker, CI/CD, cloud deployment |
+| Performance | Query optimization, caching, concurrency |
+| AI Integrations | MCP, tool calling, structured outputs |
 
 ---
 
@@ -166,6 +143,17 @@ Built a browser-based screen recording application focused on delivering a smoot
 
 - [JavaScript — Top 10% of Developers](https://www.testdome.com/certificates/a412266a0558401185672a2b03d08de0)
 - [PHP — Top 10% of Developers](https://www.testdome.com/certificates/e3ebcdc8664348268160d8cbda8e8471)
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced AI agent architectures
+- Distributed systems
+- LLM evaluation and reliability
+- Retrieval optimization
+- Production-grade AI infrastructure
+- Real-time AI applications
 
 ---
 
@@ -181,16 +169,6 @@ Built a browser-based screen recording application focused on delivering a smoot
 
 ---
 
-## 🌱 Currently Exploring
-
-- Advanced AI agent architectures
-- Distributed systems
-- Retrieval optimization
-- LLM evaluation and reliability
-- Production-grade AI infrastructure
-
----
-
 ## 🤝 Let's Connect
 
 I'm interested in collaborating on challenging engineering problems, AI products, and ambitious technology teams.
@@ -200,11 +178,6 @@ I'm interested in collaborating on challenging engineering problems, AI products
 
 <div align="center">
 
-*Building reliable systems. Turning complex problems into real products.*
+**Build intelligently. Engineer reliably.**
 
 </div>
-
-<!---
-Muhthishimiscoding/Muhthishimiscoding is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->

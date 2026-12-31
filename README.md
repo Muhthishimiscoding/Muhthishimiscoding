@@ -161,11 +161,12 @@ An AI-powered conversational commerce platform designed to help businesses deliv
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhtashimmalik&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Muhthishimiscoding&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhtashimmalik&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muhthishimiscoding&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
+
 
 ---
 
